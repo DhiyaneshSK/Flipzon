@@ -1,0 +1,13 @@
+.product-container {
+    display:flex;
+    padding:40px;
+    gap:40px;
+}
+
+.product-image img {
+    width:400px;
+}
+
+.product-info { max-width:500px; }
+
+.price { color:#ff6a00; font-size:22px; }

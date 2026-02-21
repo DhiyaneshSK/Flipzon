@@ -1,0 +1,4 @@
+@media (max-width:768px) {
+    .product-grid { flex-direction:column; }
+    .product-container { flex-direction:column; }
+}

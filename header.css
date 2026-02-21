@@ -1,0 +1,16 @@
+.header {
+    background:#0056d2;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    padding:15px 40px;
+    align-items:center;
+}
+
+.menu ul {
+    display:flex;
+    list-style:none;
+    gap:20px;
+    padding:10px 40px;
+    background:white;
+}
